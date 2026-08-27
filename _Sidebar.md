@@ -1,4 +1,4 @@
-Homework
+## Homework
 * [Game 1: Flatgame](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-1:-Flat-Game)
 * [Game 2: Pinball or Pachinko](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-2:-Pinball-or-Pachinko)
 * [Game 3: Simulation](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation)
