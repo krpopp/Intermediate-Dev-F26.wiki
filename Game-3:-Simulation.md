@@ -8,6 +8,7 @@ Create an ecosystem that will simulate with no definite end. Player interaction 
   * Lifespan: The organism should spawn and despawn based on a condition.
   * Movement: The organism should move around the space. Movement should feel different based on the creature.
   * 3 Behavior States: The organism has three identifiable states it can be in, and switches between them throughout its life based on specific conditions.
+* Indirect input: The player should not be able to control any of the creatures/entities in the simulation. The player can indirectly influence behavior (for example: placing food or items, setting system values, etc.)
 
 ## Submission
 ### For milestone 1, October 7 
