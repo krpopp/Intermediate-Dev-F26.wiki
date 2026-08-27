@@ -10,3 +10,15 @@
 ***
 
 # [Syllabus](https://docs.google.com/document/d/1OdfBHmSj7hP88jXPZInQnZVJiAsC6ghbSoIeR6896Og/edit?usp=sharing)
+
+### tl;dr policies:
+* Attendance
+  * 3 absences; more than 3 lowers your grade
+  * <15 minutes late = late; 3 lates = 1 absence
+  * >15 minutes late = absent 
+* Late work
+  * 2 free 3 day extensions (just ask!)
+  * Otherwise not accepted
+* AI
+  * Do not use chatbots or generative for visuals, audio, or code
+  * After week 7, you may use chatbot integration to debug
