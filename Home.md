@@ -8,3 +8,7 @@
 * Game club: play a few flatgames and post about what you played on Discord
 
 ***
+
+# Syllabus
+
+<iframe src="https://docs.google.com/document/d/e/2PACX-1vTulNOK7vXA1A5LEe7rR6UPTUGSKQbYsWa8Gm83OwEfpMRx4d8MHTkvPDtqubNo2069oyBQPJGGtn3P/pub?embedded=true"></iframe>
