@@ -4,11 +4,11 @@ Make a 2D pinball or pachinko game.
 ## Requirements
 * GAME CLUB: Play a digital or physical pinball or pachinko game. 
 * Prototype Requirements:
- * Theme
-* Sound
-* 5+ Obstacles (each must function differently, not just look different!)
-* Score system (must be displayed on screen)
-* Restart after losing
+  * Theme: Game must have a clear theme that's reflected in the visuals, audio, and (ideally!) level design
+  * Sound: All obstacles should have audio triggers associated with them
+  * 5+ Obstacles (each must function differently, not just look different!)
+  * Score system (must be displayed on screen)
+  * Restart after losing
 
 ## Submission
 ### For milestone 1, September 23
