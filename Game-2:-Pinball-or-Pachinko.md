@@ -3,6 +3,7 @@ Make a 2D pinball or pachinko game.
 
 ## Requirements
 * GAME CLUB: Play a digital or physical pinball or pachinko game. 
+> * Prototype Requirements:
 * Theme
 * Sound
 * 5+ Obstacles (each must function differently, not just look different!)
@@ -28,7 +29,7 @@ Make a 2D pinball or pachinko game.
 | Category  | Points| Graded|
 | ------------- | ------------- | ------------- |
 | Game Club  | 10  | P/F  |
-| Milestone Playtest  | 5  | P/F  |
+| Milestone Showcase  | 5  | P/F  |
 | Theme  | 10  | P/F  |
 | Sound  | 10  | P/F  |
 | 5+ Obstacles  | 20  | P/F per feature |
