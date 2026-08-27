@@ -3,3 +3,6 @@
 * [Game 2: Pinball or Pachinko](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-2:-Pinball-or-Pachinko)
 * [Game 3: Simulation](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation)
 * [Game 4: Sokoban](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
+
+## Agenda
+* [Week 0, 9/2](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-0)
