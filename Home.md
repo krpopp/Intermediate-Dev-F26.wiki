@@ -21,4 +21,4 @@
   * Otherwise not accepted
 * AI
   * Do not use chatbots or generative for visuals, audio, or code
-  * After week 7, you may use chatbot integration to debug
+  * After week 7, you may use chatbot integration to research code related questions 
