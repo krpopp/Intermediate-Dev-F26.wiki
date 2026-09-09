@@ -1,9 +1,8 @@
 # Player
 
 ## Components 
-
+| Screenshot | What? |
 | ------------- | ------------- |
-| Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
 ## Sprites
