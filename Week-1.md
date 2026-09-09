@@ -6,9 +6,9 @@
 * Flatgame prototype showcase
 * Game club
 * Unity stuff
- * frame animations
- * triggers
- * audio
+  * frame animations
+  * triggers
+  * audio
 * Photoshop
 * Version control
 
