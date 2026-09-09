@@ -3,14 +3,14 @@
 ## [Slides](https://docs.google.com/presentation/d/1avpLTa1Xhh2dRQskUCSbvKOvKe6AcmSC3yFWcKTRIb0/edit?usp=sharing)
 
 ## Agenda
-1. Flatgame prototype showcase
-2. Game club
-3. Unity stuff
- 1. frame animations
- 2. triggers
- 3. audio
-4. Photoshop
-5. Version control
+* Flatgame prototype showcase
+* Game club
+* Unity stuff
+ * frame animations
+ * triggers
+ * audio
+* Photoshop
+* Version control
 
 ## Due Today
 * Flatgame milestone 1
