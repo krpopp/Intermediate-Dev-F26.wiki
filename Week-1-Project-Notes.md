@@ -1,8 +1,6 @@
 # Player
 
 ## Components 
-| Screenshot | Second Header |
-| ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
 
