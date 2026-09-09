@@ -2,6 +2,9 @@
 
 ## Components 
 | Screenshot | Second Header |
+| ------------- | ------------- |
+| Content Cell  | Content Cell  |
+| Content Cell  | Content Cell  |
 
 ## Sprites
 I keep all individual parts of my dragonfly in separate game objects which are all children of the "main" player game object.
