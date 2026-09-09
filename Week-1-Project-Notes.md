@@ -3,8 +3,7 @@
 ## Components 
 | Screenshot | What? |
 | ------------- | ------------- |
-| <img width="355" height="731" alt="Screenshot 2026-09-09 at 11 52 39 AM" src="https://github.com/user-attachments/assets/e70d5d59-fbac-4a07-991b-af9fe9b7385a" />  | **Player Control**  is a script we wrote to manage input and movement. See the code file to see comments. 
-**Composite Shadow Caster 2D**
+| <img width="355" height="731" alt="Screenshot 2026-09-09 at 11 52 39 AM" src="https://github.com/user-attachments/assets/e70d5d59-fbac-4a07-991b-af9fe9b7385a" />  | **Player Control**  is a script we wrote to manage input and movement. See the code file to see comments. **Composite Shadow Caster 2D**
 |
 
 ## Sprites
