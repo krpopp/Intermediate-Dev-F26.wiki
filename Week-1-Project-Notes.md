@@ -1,5 +1,8 @@
 # Player
 
+## Components 
+| Screenshot | Second Header |
+
 ## Sprites
 I keep all individual parts of my dragonfly in separate game objects which are all children of the "main" player game object.
 
