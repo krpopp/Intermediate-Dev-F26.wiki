@@ -15,7 +15,8 @@ Make a 2D pinball or pachinko game.
 * GAME CLUB: Play a digital or physical pinball game. Post a screenshot of your high score or a selfie with your highscore + a couple of sentences analyzing the game's feel, theme, and level design in #game-club on Discord
   * Digital pinball: [Flipper Volcano](https://sokpop.itch.io/flipper-volcano), [1-Bit Pinball](https://calabi.itch.io/1-bit-pinball), [Pinbattle](https://elendow.itch.io/pinbattle), [Space Cadet](https://pinball.alula.me/)
   * Physical locations (5 bonus points!): [Chinatown Fair Family Fun Center](http://www.mychinatownfair.com/), [Pinball NYC Map](https://pinballmap.com/nyc)
-* Have a prototype to showcase in class
+* Have a prototype pushed to your game's repo and to showcase in class
+  * Your prototype must be playable. It's ok if it's buggy or bad!
 
 ### For milestone 2, September 30
 * Create a short GIF of your game and post it in #pinball on Discord
