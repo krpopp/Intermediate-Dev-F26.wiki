@@ -19,11 +19,10 @@ Create an ecosystem that will simulate with no definite end. Player interaction 
 * Have a prototype to showcase in class
 
 ### For milestone 2, October 16
-* Create a short GIF of your game and post it in #simulation on Discord
-* DM me:
+* Create a short GIF of your game and post it in #simulation on Discord with your game's itch page
+* Give me:
   * The github repo with your full project in it
     * If your repo is private, add me as a collaborator 
-  * An itch.io page with a web build of your game. You may make a Mac or Windows instead if the web build breaks.
   * A short (150 to 200 words) devlog about your intentions for this project, what you learned, and how well you think you did
 
 ## Rubric
