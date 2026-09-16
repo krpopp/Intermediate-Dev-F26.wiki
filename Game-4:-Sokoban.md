@@ -34,10 +34,9 @@ Program the logic for a Sokoban game! Your goal is to create a test environment 
 * Have your prototype pushed to the class Sokoban repo in a folder with your name. Showcase your prototype in class.
 
 ### For milestone 2, October 28
-* Create a short GIF of your game and post it in #sokoban on Discord
+* Create a short GIF of your game and post it in #sokoban on Discord with your game's itch page
 * Have pushed your final game to the class Sokoban repo
-* DM me:
-  * An itch.io page with a web build of your game. You may make a Mac or Windows instead if the web build breaks.
+* Give me:
   * A short (150 to 200 words) devlog about your intentions for this project, what you learned, and how well you think you did
 
 ## Rubric
