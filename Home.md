@@ -1,10 +1,10 @@
-# Week 1: September 3
+# Week 2: September 16
 
-### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-1)
-### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-1:-Flat-Game)
+### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-2)
+### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-2:-Pinball-or-Pachinko)
 
 ### Due next week:
-* [Flatgame](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-1:-Flat-Game) final milestone
+* [Pinball or Pachinko](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-2:-Pinball-or-Pachinko)first milestone
 
 ***
 
