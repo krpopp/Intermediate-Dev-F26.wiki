@@ -17,7 +17,7 @@ Make a 2D pinball or pachinko game.
   * Digital pachinko: [Peganomics](https://louidev.itch.io/peganomics), [Peggle](https://sinceohsix.github.io/peg86/), [Drop Guardians](https://chase-of-bass.itch.io/drop-guardians) 
   * Physical locations (5 bonus points!): [Chinatown Fair Family Fun Center](http://www.mychinatownfair.com/), [Pinball NYC Map](https://pinballmap.com/nyc)
 * Have a prototype pushed to your game's repo and to showcase in class
-  * Your prototype must be playable. It's ok if it's buggy or bad!
+  * Your prototype must be playable. It's ok if it's buggy or bad! But you must have made progress since the previous week's tutorial.
 
 ### For milestone 2, September 30
 * Create a short GIF of your game. Post it in #pinball on Discord with your game's itch link.
