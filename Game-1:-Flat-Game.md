@@ -15,7 +15,8 @@ Make a flatgame. A flatgame is a 2D exploration game with no collision and littl
 
 ### For milestone 2, September 16 (80 points)
 * Create a short GIF of your game that best showcases your flatgame and post it in #flatgames on Discord 
-And send me:
+
+Share with me (in your student folder):
 * The github repo with your full project in it
  * If your repo is private, add me as a collaborator 
 * A short (150 to 200 words) devlog about your intentions for this project, what you learned, and how well you think you did
