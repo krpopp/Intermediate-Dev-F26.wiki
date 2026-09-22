@@ -1,4 +1,4 @@
-## Big Idea: How does the built-in Unity physics system work?
+## Big Idea: How can we expand on Unity's physics?
 
 ## [Slides](https://docs.google.com/presentation/d/1vBsVy4QqR2nTCzWfe40HEMBJWdW9_TYFzJiKbv43E38/edit?usp=sharing)
 
