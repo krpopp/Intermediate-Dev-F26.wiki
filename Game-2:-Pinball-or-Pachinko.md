@@ -20,10 +20,11 @@ Make a 2D pinball or pachinko game.
   * Your prototype must be playable. It's ok if it's buggy or bad! But you must have made progress since the previous week's tutorial.
 
 ### For milestone 2, September 30
-* GIF of your game. Post it in #pinball with your game's itch link.
+* GIF of your game. Post it in #pinball on Discord
 * Give me:
   * Project repo
   * Self reflection
+  * Itch link (we'll go over this on 9/30)
 
 ## Rubric
 | Category  | Points| Graded|
