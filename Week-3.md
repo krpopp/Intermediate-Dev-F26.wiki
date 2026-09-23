@@ -8,10 +8,8 @@
 - Game feel review
 - Physics
     - Review
-    - Forces
-    - Rotation
     - Vector math
-    - Scene management
+    - Unity UI
 - Builds
 
 ## Due Today
