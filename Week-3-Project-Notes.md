@@ -7,10 +7,10 @@
 ### "Click and Drag"
 When I say that I click and dragged something in the Ball Control script, I mean that I literally took something from the Hierarchy and took it to the appropriate field in the Inspector. 
 
-This is what it looks like in code:
+This is what it looks like in code, declaring a public TMP_Text variable:<br />
 <img width="468" height="130" alt="Screenshot 2026-09-28 at 8 57 44 AM" src="https://github.com/user-attachments/assets/3b4c8bda-3528-4496-aeff-255e2263c470" />
 
-So that I can do this in the inspector: 
+So that I can do this in the inspector, bringing over a TMP_Text component:<br /> 
 <img width="868" height="485" alt="clickndrag" src="https://github.com/user-attachments/assets/eea6b9e3-e8e4-40b9-96bb-0a41b4a6c7bd" />
 
 
