@@ -1,3 +1,8 @@
+# Accessing Components in Code
+The most important thing to take from this assignment is how we're using and changing out game objects' components in our scripts. Here are a couple of examples to (hopefully!) help explain what's happening.
+
+### GetComponent
+
 # Ball
 ### Components 
 | Screenshot⠀| ? |
@@ -34,4 +39,18 @@ I set that variable by accessing the action name (for the flipper, I used a stri
 
 I can then check if the flipper input is pressed:
 <img width="563" height="215" alt="Screenshot 2026-09-28 at 9 36 32 AM" src="https://github.com/user-attachments/assets/65d215f1-3cde-4411-8741-defb338045a8" />
+
+# Canvas and UI
+In Unity, UI is contained within a canvas. The canvas manages how we want the UI to scale. For now, we want the UI to act like a HUD, as if it's glued to the screen.
+
+To get this kind of scaling, we need to set:
+* Render mode to "Screen Space - Camera". This sets the UI to scale based on the camera's size.
+* Render camera to the Main Camera. In theory, a game could have multiple cameras, so we want to specify which one to scale based on.
+* UI scale mode to scale with screen size.
+
+<img width="500" height="903" alt="canvas" src="https://github.com/user-attachments/assets/e279557f-c022-4510-bec4-5e9905f93a47" />
+
+
+
+
 
