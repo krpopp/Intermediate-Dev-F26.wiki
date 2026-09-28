@@ -3,10 +3,10 @@ The most important thing to take from this assignment is how we're using and cha
 
 ### GetComponent
 Whenever I call GetComponent by itself, I'm trying to get a reference to the component of that type that's attached to the same game object the script is on. So, on the ball:
-<img width="1298" height="785" alt="getcom" src="https://github.com/user-attachments/assets/6ea972b3-e19e-4832-9f96-7856a37810df" />
+<img width="649" height="393" alt="getcom" src="https://github.com/user-attachments/assets/6ea972b3-e19e-4832-9f96-7856a37810df" />
 
 This allows me to change the values or call functions from that RigidBody2D on the ball:
-<img width="1298" height="479" alt="change" src="https://github.com/user-attachments/assets/407d0000-06cd-4c2d-b445-194bb7fe0521" />
+<img width="649" height="240" alt="change" src="https://github.com/user-attachments/assets/407d0000-06cd-4c2d-b445-194bb7fe0521" />
 
 ### From the Inspector
 Sometimes, a component is on another GameObject, but we still need to do something to it. For example, the game's scoring currently runs from the ball object. However, the score text has to be on a different object in the canvas. How can I set the score, visually, when the text component is not on the ball?
