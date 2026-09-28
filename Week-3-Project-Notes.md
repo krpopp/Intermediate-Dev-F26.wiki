@@ -18,3 +18,20 @@ So that I can do this in the inspector, bringing over a TMP_Text component:<br /
 | Screenshot⠀| ? |
 |  ------------- | ------------- |
 | <img width="378" height="1124" alt="Screenshot 2026-09-28 at 9 00 05 AM" src="https://github.com/user-attachments/assets/be7e6fa4-6830-4856-857e-dc01b6a9bb18" />⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀  | **Flipper Control** is the script I wrote to make the flippers flip.<br /><br />_Action Name_ is a string that will take the label I gave to controlling each flipper in the input system.<br />Flip multiplier controls how much force the flipper should add to the ball. <br /><br /> **Polygon Collider**  is the flipper's hit box. By default, this will try to create a hit box that is fit to my flipper's irregular shape. I adjusted it to make it a little less processing intensive. <br /><br /> **Rigidbody 2D** gives the flipper physical properties. <br /><br /> **Hinge Joint** is the joint that attaches the flipper to an anchored position in the game world.<br />I changed the anchor position to be on the thick area where I would want the flipper to turn from. Be careful not to get the anchor confused with the object's origin point.<br />I also set the limits to be between -20 and 31.6 degrees. If you're using torque to push your flipper, make sure your limits are within 360 degrees, otherwise your flipper will spin. |
+
+# "New" Input System
+I set up the three inputs needed for this game in the InputSystem_Actions asset, which you can find in the Settings folder:
+<img width="738" height="611" alt="Screenshot 2026-09-28 at 9 30 57 AM" src="https://github.com/user-attachments/assets/0e0664cc-dc4f-4aa1-89ad-98d72e115e3d" />
+
+I created a new action - this is like a category that'll contain different inputs. All inputs in that category will trigger the action:<br />
+<img width="720" height="564" alt="input" src="https://github.com/user-attachments/assets/50e3a365-22a1-46f0-8685-27dac7f4c44e" />
+
+In code, I need to use the "using UnityEngine.InputSystem" namespace in order to access my input actions. I also declare an InputAction variable to refer to that action:<br />
+<img width="532" height="195" alt="Screenshot 2026-09-28 at 9 35 04 AM" src="https://github.com/user-attachments/assets/2172fd7a-0cf8-4e60-abba-d9230077b7a6" />
+
+I set that variable by accessing the action name (for the flipper, I used a string variable so I can set the name in the inspector and not have to have separate scripts for each flipper):
+<img width="821" height="239" alt="Screenshot 2026-09-28 at 9 36 27 AM" src="https://github.com/user-attachments/assets/b9a52571-79ae-44c6-801a-ee49820e70bc" />
+
+I can then check if the flipper input is pressed:
+<img width="563" height="215" alt="Screenshot 2026-09-28 at 9 36 32 AM" src="https://github.com/user-attachments/assets/65d215f1-3cde-4411-8741-defb338045a8" />
+
