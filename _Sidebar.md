@@ -12,3 +12,4 @@
 
 ## Project Notes
 * [Week 1, Flatgame](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-1-Project-Notes)
+* [Week 3, Pinball](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-3-Project-Notes)
