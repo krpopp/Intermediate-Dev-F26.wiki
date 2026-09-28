@@ -12,7 +12,7 @@ This allows me to change the values or call functions from that RigidBody2D on t
 Sometimes, a component is on another GameObject, but we still need to do something to it. For example, the game's scoring currently runs from the ball object. However, the score text has to be on a different object in the canvas. How can I set the score, visually, when the text component is not on the ball?
 
 For now, I've been declaring public variables and setting the variable to object that has that component from the inspector:
-<img width="1009" height="928" alt="text" src="https://github.com/user-attachments/assets/fcc84ab8-cf5d-4bbf-b2cf-bc36ac919a4b" />
+<img width="504" height="335" alt="text" src="https://github.com/user-attachments/assets/fcc84ab8-cf5d-4bbf-b2cf-bc36ac919a4b" />
 
 When I access that variable component in script, I'm literally changing its values:
 <img width="504" height="335" alt="texttoo" src="https://github.com/user-attachments/assets/aa444088-636e-4086-bc18-1969bf0665e2" />
