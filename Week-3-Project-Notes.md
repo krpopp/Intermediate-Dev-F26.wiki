@@ -15,7 +15,7 @@ For now, I've been declaring public variables and setting the variable to object
 <img width="504" height="335" alt="text" src="https://github.com/user-attachments/assets/fcc84ab8-cf5d-4bbf-b2cf-bc36ac919a4b" />
 
 When I access that variable component in script, I'm literally changing its values:
-<img width="504" height="335" alt="texttoo" src="https://github.com/user-attachments/assets/aa444088-636e-4086-bc18-1969bf0665e2" />
+<img width="504" height="435" alt="texttoo" src="https://github.com/user-attachments/assets/aa444088-636e-4086-bc18-1969bf0665e2" />
 
 
 # Ball
