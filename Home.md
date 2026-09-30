@@ -1,10 +1,10 @@
-# Week 3: September 23
+# Week 3: September 30
 
-### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-3)
-### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-2:-Pinball-or-Pachinko)
+### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-4)
+### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation)
 
 ### Due today:
-* [Pinball or Pachinko](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-2:-Pinball-or-Pachinko) first milestone
+* [Pinball or Pachinko](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-2:-Pinball-or-Pachinko) final milestone
 
 ***
 
