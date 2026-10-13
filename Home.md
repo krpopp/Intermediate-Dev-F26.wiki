@@ -1,10 +1,10 @@
-# Week 5: October 7
+# Week 6: October 8
 
-### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-5)
+### 10/13 is lab! No lecture this week.
 ### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation)
 
-### Due today:
-* [Simulation](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation) milestone 1
+### Due Friday:
+* [Simulation](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation) milestone 2
 
 ***
 
