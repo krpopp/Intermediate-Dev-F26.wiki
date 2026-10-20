@@ -1,10 +1,17 @@
-# Week 6: October 8
+# Week 7: October 21
 
-### 10/13 is lab! No lecture this week.
-### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation)
+### Big Idea: How do you collaborate on a digital game with others?
+### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
-### Due Friday:
-* [Simulation](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-3:-Simulation) milestone 2
+## Agenda
+* Sim game showcase
+* Welcome to the third dimension
+* 3D screenshot recreation
+* Expanding on a code base
+* Branches
+
+### Due Today:
+* Nothing!
 
 ***
 
