@@ -1,5 +1,5 @@
 ## Prompt
-Program the logic for a Sokoban game! Your goal is to create a test environment that can successfully leverage each block’s unique behavior, without editing the provided scripts.
+We're making a Sokoban game together! Your goal is to create your own sokoban levels and unique block behavior.
 
 ## Restrictions
 * You may _not_ edit the provided scripts.
