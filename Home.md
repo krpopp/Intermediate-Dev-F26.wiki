@@ -3,13 +3,6 @@
 ### Big Idea: How do you collaborate on a digital game with others?
 ### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
-## Agenda
-* Sim game showcase
-* Welcome to the third dimension
-* 3D screenshot recreation
-* Expanding on a code base
-* Branches
-
 ### Due Today:
 * Nothing!
 
