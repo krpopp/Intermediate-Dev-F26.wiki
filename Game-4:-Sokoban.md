@@ -12,7 +12,7 @@ Program the logic for a Sokoban game! Your goal is to create a test environment 
 * 3 Sokoban puzzle levels
 * Game design
    * At least one of the provided block prefabs are used at least once in your levels
-   * At least one new block time, extended from the existing block code base
+   * At least one new block type whose class is extended from the existing block code base
    * Win/lose states
       * There must be a way to solve each level. Solving the puzzle triggers a win sequence and loads the next scene when prompted.
       * There must be a way to lose each level. This could be as robust as detecting when the puzzle is unsolvable or as simple as allowing the player to restart the level at any time or something else.
