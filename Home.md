@@ -1,6 +1,6 @@
 # Week 7: October 21
 
-### Big Idea: How do you collaborate on a digital game with others?
+### Agenda
 ### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
 ### Due Today:
