@@ -45,7 +45,7 @@ We're making a Sokoban game together! Your goal is to create your own sokoban le
 | Milestone Showcase  | 5  | P/F  |
 | 3 puzzles  | 12 (4 points each)  | P/F  |
 | One provided block is used  | 5  | P/F |
-| Full game loop  | 13  | P/F  |
+| Custom block using block base class  | 13  | P/F  |
 | Win/lose states  | 15  | P/F  |
 | All new visuals  | 10  | P/F  |
 | Functional lighting  | 5  | P/F  |
