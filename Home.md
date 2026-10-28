@@ -10,6 +10,7 @@
 - Extended classes
   - Making a block, easy
   - Making a block, hard
+- The final project
 
 ### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
