@@ -29,7 +29,9 @@ Some of these examples are more literal than others. _Superhotline Miami_ is ver
 - No Roles
   - There are no fixed roles in this project. Everyone does everything.
 - Everyone Codes 
-  - ALL group members must contribute to the game’s code base. I will monitor your repositories to ensure this.
+  - ALL group members must contribute to the game’s code base. I will monitor your repositories.
+- No extensions
+  - You must turn in a deliverable on the day it's due. Your grade for that week will be based on how well you met that milestone's goals or how well you re-scoped. 
 
 ## Pre-approved games
 You must choose one of the following games to be ½ of your mashup. 
