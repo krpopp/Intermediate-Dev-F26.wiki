@@ -17,5 +17,5 @@
 ## Due Today
 * [Sokoban Milestone 1](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
-## Due Next Week ON FRIDAY
+## Due Next Week
 * [Sokoban Milestone 2](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
