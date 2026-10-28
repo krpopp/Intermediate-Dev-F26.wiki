@@ -10,13 +10,7 @@ Your vertical slice should include the main mechanics and features of your game,
 ## Mashups
 In music, a [mashup](https://en.wikipedia.org/wiki/Mashup_(music)) combines two or more existing songs into a transformative work. The pleasure of a mashup is the way the parts of the original songs mesh in the new piece. A good mashup doesn’t overlay two tracks arbitrarily! Rather, the component songs are chosen for how they compliment each other and are altered as needed to enhance the composition.
 
-The original games you mash up need to be identifiably present in your version. While you don’t need to be as literal as the musical version of a mashup, I should still be able to see the fingerprints of your chosen games.
-
-For example, don’t use the exact assets of _Anthology of a Killer_ with the exact level design of _Baba is You_. Instead, you can use the artstyle of _Anthology_ with _Baba_’s sokoban-like gameplay. In this case, it’s ok that _Baba_’s influence is more based on genre.
-
-On the opposite end, you shouldn’t mashup two genres only. At least one of the specific games you choose should have an obvious influence on your game.
-
-## Examples:
+### Examples:
 - [Superhotline Miami](https://albatr.itch.io/superhotline-miami)
 - [Tetrissweeper](https://kertisjones.itch.io/tetrisweeper)
 - [Half-Line Miami](https://thomaskole.itch.io/hlm)
@@ -28,14 +22,14 @@ Some of these examples are more literal than others. _Superhotline Miami_ is ver
 
 ## Other Details & Constraints
 - 2D and 3D
-  - One of your mashup games must be a 2D or 2.5D game. Both games cannot be 3D. 
+  - One of your mashup games must be a 2D or 2.5D game.
   - Your project concept can only be 2D or 2.5D.
 - Teams of Two 
-  - You will work in pairs. I am open to groups of three if you can make your case to me. Absolutely no solo projects or more than three members in a team.
+  - (And one group of three, due to class size.)
 - No Roles
-  - There are no fixed roles in this project. One person can take on the bulk of a particular aspect of production, but should be able to contribute to another discipline as needed.
+  - There are no fixed roles in this project. Everyone does everything.
 - Everyone Codes 
-  - ALL group members must contribute to the game’s code base. One person can take on a larger share of the programming, but everyone must at least do some scripting. 
+  - ALL group members must contribute to the game’s code base. I will monitor your repositories to ensure this.
 
 ## Pre-approved games
 You must choose one of the following games to be ½ of your mashup. 
@@ -62,7 +56,7 @@ All milestone deliverables must include a group devlog in your repo’s wiki.
 ## Paired programming
 Pair programming is a common, vital practice to collaborative coding. In this format, one person is the “driver” or person who is typing the code and the other is the “navigator” or the person who is narrating what code should be written.
 
-You are required to have a pair programming session for every milestone (excluding the analysis and prototyping phase), swapping roles each session. As a part of this exercise you’ll take a selfie as evidence and include a brief description of the session in your devlog.
+You are required to have a pair programming session for every milestone, swapping roles each session. As a part of this exercise you’ll take a selfie as evidence and include a brief description of the session in your devlog.
 
 ## Devlogs
 You and your partner will write short (200-300 words) devlogs to accompany your milestone build each week.
