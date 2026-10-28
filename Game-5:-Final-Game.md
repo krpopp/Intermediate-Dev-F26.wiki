@@ -36,3 +36,11 @@ Some of these examples are more literal than others. _Superhotline Miami_ is ver
   - There are no fixed roles in this project. One person can take on the bulk of a particular aspect of production, but should be able to contribute to another discipline as needed.
 - Everyone Codes 
   - ALL group members must contribute to the game’s code base. One person can take on a larger share of the programming, but everyone must at least do some scripting. 
+
+## Deliverables
+All milestone deliverables must include a group devlog in your repo’s wiki. 
+
+| Deliverable | Date |
+| ---- | ---- |
+| Project plan | November 11 |
+
