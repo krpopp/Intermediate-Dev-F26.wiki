@@ -7,11 +7,13 @@
 - Sokoban playtesting
 - Game club discussion
 - More 3D
+  - Importing meshes
   - Lighting
   - Skyboxes
+  - Cameras
 - Extended classes
   - Making a block, easy
-  - Making a block, hard
+  - Making a block, medium
 - The final project
 
 ## Due Today
