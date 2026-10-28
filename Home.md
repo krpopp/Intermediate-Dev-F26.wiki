@@ -1,10 +1,20 @@
 # Week 7: October 21
 
 ### Agenda
+- Lab check in
+- Sokoban playtesting
+- Game club discussion
+- More 3D
+  - Lighting
+  - Skyboxes
+- Extended classes
+  - Making a block, easy
+  - Making a block, hard
+
 ### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
 ### Due Today:
-* Nothing!
+* [Sokoban milestone 1](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
 ***
 
