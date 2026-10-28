@@ -17,12 +17,12 @@ For example, don’t use the exact assets of _Anthology of a Killer_ with the ex
 On the opposite end, you shouldn’t mashup two genres only. At least one of the specific games you choose should have an obvious influence on your game.
 
 ## Examples:
-[Superhotline Miami](https://albatr.itch.io/superhotline-miami)
-[Tetrissweeper](https://kertisjones.itch.io/tetrisweeper)
-[Half-Line Miami](https://thomaskole.itch.io/hlm)
-[Siege of Osaka](https://hwilson.itch.io/siege-of-osaka)
-[CHESS IS STUPID!](https://hwilson.itch.io/chess-is-stupid)
-[Long Long](https://tapehead-games.itch.io/long-long-a-snake-lies-in-the-past)
+- [Superhotline Miami](https://albatr.itch.io/superhotline-miami)
+- [Tetrissweeper](https://kertisjones.itch.io/tetrisweeper)
+- [Half-Line Miami](https://thomaskole.itch.io/hlm)
+- [Siege of Osaka](https://hwilson.itch.io/siege-of-osaka)
+- [CHESS IS STUPID!](https://hwilson.itch.io/chess-is-stupid)
+- [Long Long](https://tapehead-games.itch.io/long-long-a-snake-lies-in-the-past)
 
 Some of these examples are more literal than others. _Superhotline Miami_ is very obvious in its combining of _Hotline Miami_ and _SuperHot; Siege of Osaka_ clearly patterns off of _Brick Breaker_ and only loosely uses beat-em-ups for its gameplay twist.
 
