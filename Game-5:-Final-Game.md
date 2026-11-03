@@ -49,6 +49,7 @@ All milestone deliverables must include a group devlog in your repo’s wiki.
 
 | Deliverable | Date | Turned in |
 | ---- | ---- | ---- | 
+| Partner notification | November 6 | Email or DM me |
 | Project Plan | November 11 | In-class meeting with Karina |
 | Prototypes | November 18 | Presented in class |
 | Milestone 1 | November 25 | Presented in class + repository |
