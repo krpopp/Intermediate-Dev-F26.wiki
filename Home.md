@@ -1,11 +1,11 @@
-# Week 7: October 21
+# Week 9: November 3
 
-### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-8)
+### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-9)
 
-### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
+### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-5:-Final-Game)
 
 ### Due Today:
-* [Sokoban milestone 1](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
+* [Sokoban milestone 2](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-4:-Sokoban)
 
 ***
 
