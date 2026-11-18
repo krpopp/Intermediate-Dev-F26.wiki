@@ -1,11 +1,11 @@
-# Week 10: November 11
+# Week 11: November 18
 
-### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-10)
+### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-11)
 
 ### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-5:-Final-Game)
 
 ### Due Today:
-* [Project Plan](https://docs.google.com/document/d/1tBCK5cZAT8p1Nyfuaie5d2hvaT-bjhF5phNPQN_mT_k/edit?usp=sharing)
+* [Final Game Prototypes](https://docs.google.com/document/d/1tBCK5cZAT8p1Nyfuaie5d2hvaT-bjhF5phNPQN_mT_k/edit?usp=sharing)
 
 ***
 
