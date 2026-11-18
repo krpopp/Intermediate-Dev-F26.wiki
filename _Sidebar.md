@@ -16,6 +16,7 @@
 * [Week 8, 10/28](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-8)
 * [Week 9, 11/4](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-9)
 * [Week 10, 11/11](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-10)
+* [Week 11, 11/18](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-11)
 
 ## Project Notes
 * [Week 1, Flatgame](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-1-Project-Notes)
