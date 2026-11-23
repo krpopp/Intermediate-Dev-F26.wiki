@@ -73,7 +73,7 @@ You will also include documentation about your process, including selfies of you
 ## Submission
 Your team will adhere to a higher standard of version control use than previous assignments. Your main branch will act as the stable version of your game. You will make weekly pull requests to turn in your milestone deliverables. 
 
-All game deliverables will be made through a pull request to the main branch of your repo. All text deliverables will be made on your repo’s wiki.
+All game deliverables will be made through a pull request to the main branch of your repo. All text deliverables will be made on your repo’s wiki or in your team's group folder.
 
 **If no team 'nukes' their repository, we will have a pizza party on the final class meeting.**
 
