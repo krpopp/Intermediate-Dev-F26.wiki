@@ -45,7 +45,7 @@ You must choose one of the following games to be ½ of your mashup.
 Your second game is up to you, but must be approved by me by November 18.
 
 ## Deliverables
-All milestone deliverables must include a group devlog in your repo’s wiki. 
+All milestone deliverables must include a group devlog in your repo’s wiki or in your group folder. 
 
 You can find (and should closely! read! detailed descriptions of the individual assignments [here](https://docs.google.com/document/d/1tBCK5cZAT8p1Nyfuaie5d2hvaT-bjhF5phNPQN_mT_k/edit?usp=sharing).
 
