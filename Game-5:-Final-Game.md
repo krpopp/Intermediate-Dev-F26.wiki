@@ -63,6 +63,8 @@ Pair programming is a common, vital practice to collaborative coding. In this fo
 
 You are required to have a pair programming session for every milestone, swapping roles each session. As a part of this exercise you’ll take a selfie as evidence and include a brief description of the session in your devlog.
 
+November 24 edit: You can do your paired programming sessions whenever, including outside of class. This should be something you schedule as a part of your weekly plan. You can do it in lab; there will not be time to do it in lecture.
+
 ## Devlogs
 You and your partner will write short (200-300 words) devlogs to accompany your milestone build each week.
 
