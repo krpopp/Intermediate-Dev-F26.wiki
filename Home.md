@@ -9,6 +9,8 @@
 
 ### Due Today:
 * ["Final" Game](https://docs.google.com/document/d/1tBCK5cZAT8p1Nyfuaie5d2hvaT-bjhF5phNPQN_mT_k/edit?usp=sharing)
+  * Fully playable, somewhat unpolished, some placeholder assets
+* Final final version due 12/16
 
 ***
 
