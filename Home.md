@@ -1,11 +1,14 @@
-# Week 13: December 2
+# Week 14: December 9
 
-### [Agenda](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Week-11)
+### Agenda
+1. Presentations
+2. Playtesting
+3. Class-post mortem 
 
 ### [Current Project](https://github.com/krpopp/Intermediate-Dev-F26/wiki/Game-5:-Final-Game)
 
 ### Due Today:
-* [Milestone 2](https://docs.google.com/document/d/1tBCK5cZAT8p1Nyfuaie5d2hvaT-bjhF5phNPQN_mT_k/edit?usp=sharing)
+* ["Final" Game](https://docs.google.com/document/d/1tBCK5cZAT8p1Nyfuaie5d2hvaT-bjhF5phNPQN_mT_k/edit?usp=sharing)
 
 ***
 
